@@ -14,7 +14,7 @@ const nav = ['MODELLAR','3D STUDIO','AVTOSALON','ALOQA']
 
 function Showroom3D({paint,interior,setInterior}) {
   function Car() {
-    const glass = new THREE.MeshPhysicalMaterial({color:'#17232d',roughness:.12,metalness:.3,transparent:true,opacity:interior?.16:.72,side:THREE.DoubleSide});
+    const glass = new THREE.MeshPhysicalMaterial({color:'#17232d',roughness:.12,metalness:.3,transparent:true,opacity:interior ? 0.16 : 0.72,side:THREE.DoubleSide});
     return <group rotation={[0,-.35,0]}>
       <mesh castShadow position={[0,.82,0]}><boxGeometry args={[2,.48,4.3]}/><meshPhysicalMaterial color={paint} metalness={.7} roughness={.22} clearcoat={1}/></mesh>
       <mesh castShadow position={[0,1.18,-.2]}><boxGeometry args={[1.8,.62,2.2]}/><meshPhysicalMaterial color={paint} metalness={.65} roughness={.2} clearcoat={1}/></mesh>
@@ -28,7 +28,7 @@ function Showroom3D({paint,interior,setInterior}) {
         </group>)}
         {[-1.4,1.4].map(z=><group key={z} position={[x*1.25,.45,z]} rotation={[0,0,Math.PI/2]}>
           <mesh><cylinderGeometry args={[.42,.42,.24,40]}/><meshStandardMaterial color="#101114" roughness={.9}/></mesh>
-          <mesh position={[0,.13,0]}><cylinderGeometry args={[.24,.24,.04,32]}/><meshStandardMaterial color="#b8bec5" metalness:.85 roughness:.2/></mesh>
+          <mesh position={[0,.13,0]}><cylinderGeometry args={[.24,.24,.04,32]}/><meshStandardMaterial color="#b8bec5" metalness={0.85} roughness={0.2}/></mesh>
         </group>)}
       </group>)}
       {[-.72,.72].map(x=><group key={x}>
