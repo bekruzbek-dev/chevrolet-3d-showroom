@@ -18,9 +18,9 @@ function Showroom3D({paint,interior,setInterior}) {
     return <group rotation={[0,-.35,0]}>
       <mesh castShadow position={[0,.82,0]}><boxGeometry args={[2,.48,4.3]}/><meshPhysicalMaterial color={paint} metalness={.7} roughness={.22} clearcoat={1}/></mesh>
       <mesh castShadow position={[0,1.18,-.2]}><boxGeometry args={[1.8,.62,2.2]}/><meshPhysicalMaterial color={paint} metalness={.65} roughness={.2} clearcoat={1}/></mesh>
-      <mesh position={[0,1.23,-.2]}><boxGeometry args={[1.78,.5,2.12]}/>{glass}</mesh>
-      <mesh position={[0,1.23,1.02]}><boxGeometry args={[1.7,.42,.04]}/>{glass}</mesh>
-      <mesh position={[0,1.23,-1.3]}><boxGeometry args={[1.7,.42,.04]}/>{glass}</mesh>
+      <mesh position={[0,1.23,-.2]}><boxGeometry args={[1.78,.5,2.12]}/><primitive object={glass} attach="material"/></mesh>
+      <mesh position={[0,1.23,1.02]}><boxGeometry args={[1.7,.42,.04]}/><primitive object={glass} attach="material"/></mesh>
+      <mesh position={[0,1.23,-1.3]}><boxGeometry args={[1.7,.42,.04]}/><primitive object={glass} attach="material"/></mesh>
       {[-.68,.68].map(x=><group key={x}>
         {[-.7,.7].map(z=><group key={z} position={[x,.0,z]}>
           <mesh position={[0,.9,0]}><boxGeometry args={[.48,.16,.55]}/><meshStandardMaterial color="#17191d"/></mesh>
