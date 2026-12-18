@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react'
+import React, { useState } from 'react'
 import { ArrowDown, ArrowRight, ArrowUpRight, Menu, X, ChevronLeft, ChevronRight, Gauge, Zap, Fuel, CarFront, MapPin, Phone, CalendarDays, Check, Play, SlidersHorizontal } from 'lucide-react'
 
 const cars = [
