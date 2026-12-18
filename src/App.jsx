@@ -3,7 +3,7 @@ import { ArrowDown, ArrowRight, ArrowUpRight, Menu, X, ChevronLeft, ChevronRight
 
 const cars = [
   { name:'ONIX', type:'SEDAN', price:'199 900 000', power:'132 hp', engine:'1.2 Turbo', image:'https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=85', tag:'ENG OMMABOP' },
-  { name:'TRACKER', type:'SUV', price:'224 қә900 000', power:'132 hp', engine:'1.2 Turbo', image:'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=85', tag:'YANGI AVLOD' },
+  { name:'TRACKER', type:'SUV', price:'224 900 000', power:'132 hp', engine:'1.2 Turbo', image:'https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=85', tag:'YANGI AVLOD' },
   { name:'MALIBU XL', type:'SEDAN', price:'375 000 000', power:'236 hp', engine:'2.0 Turbo', image:'https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=1200&q=85', tag:'PREMIUM' },
   { name:'TAHOE', type:'FULL-SIZE SUV', price:'1 050 000 000', power:'355 hp', engine:'5.3 V8', image:'https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=85', tag:'FLAGMAN' }
 ]
